@@ -1,0 +1,4 @@
+/* Penyesuaian Style kustom (jika diperlukan tambahan gaya kustom di luar kelas Tailwind) */
+body {
+    font-family: 'Inter', sans-serif;
+}
